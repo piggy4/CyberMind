@@ -1,0 +1,6 @@
+{
+  "timestamp": 0,
+  "agent_position": [12, 64, -3],
+  "view_direction": [0.2, 0.8],
+  "visible_objects": ["block", "creeper"]
+}

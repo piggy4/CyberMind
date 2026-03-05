@@ -1,0 +1,6 @@
+{
+  "task": "block_navigation",
+  "environment": "minecraft_sim",
+  "episode_length": 120,
+  "version": "0.1"
+}
